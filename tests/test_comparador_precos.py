@@ -4,7 +4,7 @@ import unittest
 
 import pandas as pd
 
-from comparador_precos import (
+from src.comparador_precos import (
     Consulta, base_demonstracao, base_vazia, comparar, deduplicar,
     exportar_csv, ler_csv, numero, relatorio_html, url_canonica, validar_base,
 )
