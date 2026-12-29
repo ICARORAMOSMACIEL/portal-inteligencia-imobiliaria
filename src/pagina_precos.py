@@ -14,7 +14,7 @@ from src.comparador_precos import (
 )
 
 
-BASE_PATH = Path(__file__).resolve().parent / "data" / "terrenos_mercado.csv"
+BASE_PATH = Path(__file__).resolve().parent.parent / "data" / "terrenos_mercado.csv"
 
 
 def _hoje():
