@@ -143,8 +143,9 @@ SIRGAS 2000 / UTM zona 22S
 portal-inteligencia-imobiliaria/
 │
 ├── app.py
-├── comparador_precos.py
-├── pagina_precos.py
+├── src/
+│   ├── comparador_precos.py
+│   └── pagina_precos.py
 ├── README.md
 ├── requirements.txt
 ├── packages.txt

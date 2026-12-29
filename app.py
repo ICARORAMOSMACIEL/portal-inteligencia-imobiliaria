@@ -14,6 +14,8 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, Tabl
 from shapely.geometry import Point
 from streamlit_folium import st_folium
 
+from src.pagina_precos import renderizar_comparador
+
 APP_VERSION = "1.1.0"
 
 # ============================================================
@@ -56,6 +58,16 @@ st.markdown(
     "Plataforma de viabilidade construtiva (LOUOS/SIMGeo), "
     "simulador de potencial e avaliação financeira de VGV."
 )
+
+pagina = st.sidebar.radio(
+    "Página",
+    ["Viabilidade construtiva", "Comparar preços de terrenos"],
+    key="pagina_portal",
+)
+
+if pagina == "Comparar preços de terrenos":
+    renderizar_comparador()
+    st.stop()
 
 # ============================================================
 # FUNÇÕES AUXILIARES DE FORMATAÇÃO (PADRÃO BRASILEIRO)

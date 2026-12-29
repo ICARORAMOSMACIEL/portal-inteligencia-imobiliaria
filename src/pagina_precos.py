@@ -7,14 +7,14 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 import streamlit as st
 
-from comparador_precos import (
+from src.comparador_precos import (
     COLUNAS, MIN_COMPARAVEIS, RESTRICOES, STATUS, TOPOGRAFIAS, Consulta,
     base_demonstracao, base_vazia, comparar, deduplicar, exportar_csv, ler_csv,
     reais, relatorio_html, validar_base,
 )
 
 
-BASE_PATH = Path(__file__).resolve().parent / "data" / "terrenos_mercado.csv"
+BASE_PATH = Path(__file__).resolve().parent.parent / "data" / "terrenos_mercado.csv"
 
 
 def _hoje():
